@@ -1,38 +1,145 @@
-.App {
+/* App.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+/* Page container */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Titles */
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #2e7d3d;
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #444;
+  margin: 1rem 0;
+}
+
+/* Controls row */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Dropdown */
+.dropdown {
+  flex: 1;
+  max-width: 300px;
+}
+
+.react-select {
+  font-size: 0.9rem;
+}
+
+/* Button */
+.submit-btn {
+  background: #2e7d3d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover:enabled {
+  background: #2e7d3d;
+}
+
+.submit-btn:disabled {
+  background: #c5eec8;
+  cursor: not-allowed;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+
+.distance-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.distance-table th,
+.distance-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.distance-table thead {
+  background: #e9fbe9;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.distance-table tr:nth-child(even) {
+  background: #fafafa;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.row-label {
+  font-weight: bold;
+  background: #f3f3f3;
 }
 
-.App-link {
-  color: #61dafb;
+/* Graph */
+.graph-container {
+  width: 100%;
+  height: 500px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 0.5rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.descriptions {
+  margin-bottom: 2rem;
+}
+
+.religion-description {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f9fff9;
+}
+
+.religion-description h3 {
+  color: #50cc68;
+  margin-bottom: 0.5rem;
+}
+
+.religion-description ul {
+  padding-left: 1rem;
+}
+
+.religion-description li {
+  margin-bottom: 0.25rem;
 }
